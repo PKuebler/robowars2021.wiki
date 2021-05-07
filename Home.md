@@ -3,9 +3,10 @@
 ## Voreinstellungen:
 ### Online-PvP:
 Zeile 253: twoLocalPlayers = False
+
 Ein Spieler muss in Zeile 251: host = True setzen, einer False
-Der Host muss das Spiel zuerste starten, der Guest muss nach Start beitreten
-Beide Spieler müssen die identische SessionID eingeben, aber einen unterschiedlichen Namen setzen.
+
+Der Host muss das Spiel zuerst starten, der Guest muss nach Start beitreten. Beide Spieler müssen die identische SessionID eingeben, aber einen unterschiedlichen Namen setzen.
 
 ### Local PvP:
 Zeile 253: twoLocalPlayers = True
