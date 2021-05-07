@@ -15,3 +15,5 @@ Beide Spieler ziehen abwechselnd (die anderen Spieler sollten bei der Befehlsein
 Beide Seiten geben gleichzeitig (online) bzw. hintereinander (local) einen Befehl ein. Sobald beide einen Befehl gesetzt haben, wird dieser abgearbeitet und die nächste Runde startet.
 
 Befehle können Bewegung oder ein Schuss sein. Zum Umschalten muss Space gedrückt werden. Der Mauszeiger zeigt an, welcher Modus aktiv ist und ob eine Bewegung erlaubt ist. Das Ziel der Bewegung bzw. das Zielfeld des Schusses werden dann mit Mausklick gesetzt.
+
+![](https://user-images.githubusercontent.com/41514567/117504035-223d8b00-af82-11eb-9881-5c56b3796a6d.jpg)
